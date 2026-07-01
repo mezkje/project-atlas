@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: alphasignal-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: alphasignal
+      POSTGRES_PASSWORD: alphasignal
+      POSTGRES_DB: alphasignal
+    ports:
+      - "5432:5432"
+    volumes:
+      - alphasignal_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U alphasignal -d alphasignal"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  alphasignal_pgdata:

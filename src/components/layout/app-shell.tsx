@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   Bell,
   Menu,
+  Newspaper,
   Radio,
   Settings,
   Star,
@@ -21,6 +22,7 @@ import { type ReactNode, useEffect, useState } from "react";
 const navItems = [
   { href: "/app", label: "Brief", icon: Sunrise, exact: true },
   { href: "/app/feed", label: "Feed", icon: Radio },
+  { href: "/app/news", label: "Intelligence", icon: Newspaper },
   { href: "/app/watchlists", label: "Watchlists", icon: Star },
   { href: "/app/alerts", label: "Alerts", icon: Bell },
 ];
