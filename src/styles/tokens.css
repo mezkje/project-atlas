@@ -1,0 +1,102 @@
+/**
+ * AlphaSignal Design Tokens
+ * Source of truth: UI/UX Design Bible v1.0
+ * Tailwind v4 @theme maps these to utility classes.
+ */
+
+@theme inline {
+  /* ── Backgrounds & Surfaces ── */
+  --color-bg-base: #09090b;
+  --color-bg-surface-1: #0f0f12;
+  --color-bg-surface-2: #141418;
+  --color-bg-surface-3: #1a1a1f;
+  --color-bg-surface-4: #222228;
+  --color-bg-inset: #0c0c0e;
+  --color-bg-overlay: rgb(9 9 11 / 0.72);
+
+  /* ── Borders ── */
+  --color-border-subtle: #1f1f24;
+  --color-border-default: #2a2a32;
+  --color-border-strong: #3a3a44;
+  --color-border-focus: #3b82f6;
+
+  /* ── Text ── */
+  --color-text-primary: #fafafa;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  --color-text-disabled: #52525b;
+  --color-text-inverse: #09090b;
+
+  /* ── Accent ── */
+  --color-accent-primary: #3b82f6;
+  --color-accent-primary-hover: #2563eb;
+  --color-accent-primary-muted: rgb(59 130 246 / 0.12);
+  --color-accent-primary-subtle: rgb(59 130 246 / 0.06);
+
+  /* ── Semantic: Market Direction ── */
+  --color-semantic-bull: #34d399;
+  --color-semantic-bull-muted: rgb(52 211 153 / 0.12);
+  --color-semantic-bear: #f87171;
+  --color-semantic-bear-muted: rgb(248 113 113 / 0.12);
+  --color-semantic-neutral: #fbbf24;
+  --color-semantic-neutral-muted: rgb(251 191 36 / 0.1);
+
+  /* ── Importance ── */
+  --color-importance-critical: #ef4444;
+  --color-importance-high: #f97316;
+  --color-importance-medium: #eab308;
+  --color-importance-low: #71717a;
+
+  /* ── Confidence ── */
+  --color-confidence-high: #34d399;
+  --color-confidence-medium: #fbbf24;
+  --color-confidence-low: #71717a;
+
+  /* ── Feedback ── */
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+  --color-info: #60a5fa;
+
+  /* ── Typography ── */
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --text-display-xl: 3rem;
+  --text-display-xl--line-height: 3.5rem;
+  --text-display-lg: 2.5rem;
+  --text-display-lg--line-height: 3rem;
+  --text-display-md: 2rem;
+  --text-display-md--line-height: 2.5rem;
+
+  /* ── Radius ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows (floating layers only) ── */
+  --shadow-elevation-1: 0 4px 24px rgb(0 0 0 / 0.24);
+  --shadow-elevation-2: 0 8px 40px rgb(0 0 0 / 0.4);
+
+  /* ── Motion ── */
+  --ease-default: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-instant: 80ms;
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+
+  /* ── Layout ── */
+  --width-sidebar: 240px;
+  --width-sidebar-collapsed: 64px;
+  --height-topbar: 3.5rem;
+  --height-topbar-mobile: 3rem;
+  --max-width-content: 1120px;
+  --max-width-prose: 680px;
+  --max-width-marketing: 1200px;
+
+  --spacing-section: 5rem;
+  --spacing-section-lg: 6rem;
+}
